@@ -1,4 +1,6 @@
-# godot-template
+# Privacy Please
+
+For spoiler's sake, the story drafting will happen in `STORY.md`, and will avoid this readme file. 
 
 
 # Cool resources
