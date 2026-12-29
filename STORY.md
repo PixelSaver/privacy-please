@@ -17,6 +17,6 @@ Over the years, law enforcement has taken down other encrypted phone companies, 
 
 ANOM was built on the newest android phone line, but it also had a camera, assuredly private and encrypted, while everyone else was on old technology and without photo and video. 
 
-Why you're really alive? You went to the FBI. You've set it up so that every phone reports to you, and you're selling that information and capability to law enforcement, as a get out of jail free card. And it worked.
+Why you're really alive? You went to the FBI.(Probably should be caught, but given a chance) You've set it up so that every phone reports to you, and you're selling that information and capability to law enforcement, as a get out of jail free card. And it worked.
 
 You are given a salary and employ some overseas software engineers, and are let in on secrets revolving the program. 

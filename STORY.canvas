@@ -1,5 +1,6 @@
 {
 	"nodes":[
+		{"id":"d28a1c43d919257b","type":"group","x":1760,"y":220,"width":2720,"height":1630,"label":"Endings"},
 		{"id":"3e08b91488233a39","type":"file","file":"STORY.md","x":-500,"y":-440,"width":1120,"height":1060},
 		{
 			"id":"7fd555d4f72a7943",
@@ -58,17 +59,6 @@
 			"height":380
 		},
 		{
-			"id":"46edd44ee54c8173",
-			"type":"text",
-			"text":"Maybe the UI gets better or you get tools for mass checking. \n- Maybe a skill that focuses all possibly heinous ones?\n- Language translator? (we can just use wingdings or enchantment table)",
-			"styleAttributes":{},
-			"x":-980,
-			"y":2180,
-			"width":400,
-			"height":320,
-			"color":"5"
-		},
-		{
 			"id":"c51d7740c8e60812",
 			"type":"text",
 			"text":"You're reprimanded, paid less, and law enforcement is more suspicious of you",
@@ -78,16 +68,6 @@
 			"width":340,
 			"height":100,
 			"color":"1"
-		},
-		{
-			"id":"f61dc1336376e7e9",
-			"type":"text",
-			"text":"Should also have some morally questionable ones on there; with regular civilians and human stories.\n1. Difficult breakups (exes and stalking) maybe given chance to fix?\n2. ",
-			"styleAttributes":{},
-			"x":-1300,
-			"y":1460,
-			"width":480,
-			"height":360
 		},
 		{
 			"id":"fcfdb01590f7bb42",
@@ -119,7 +99,7 @@
 			"x":-520,
 			"y":2860,
 			"width":1060,
-			"height":760
+			"height":640
 		},
 		{
 			"id":"5b6b1e12e350e746",
@@ -173,6 +153,127 @@
 			"y":2020,
 			"width":560,
 			"height":290
+		},
+		{
+			"id":"46edd44ee54c8173",
+			"type":"text",
+			"text":"Maybe the UI gets better or you get tools for mass checking. \n- Maybe a skill that focuses all possibly heinous ones?\n- Language translator? (we can just use wingdings or enchantment table)",
+			"styleAttributes":{},
+			"x":-1040,
+			"y":1960,
+			"width":400,
+			"height":320,
+			"color":"5"
+		},
+		{
+			"id":"f61dc1336376e7e9",
+			"type":"text",
+			"text":"Should also have some morally questionable ones on there; with regular civilians and human stories.\n1. Difficult breakups (exes and stalking) maybe given chance to fix?\n2. coworker ask you for information on someone",
+			"styleAttributes":{},
+			"x":-1400,
+			"y":980,
+			"width":480,
+			"height":360
+		},
+		{
+			"id":"302b78757e4ca4a6",
+			"type":"text",
+			"text":"Option to betray FBI and maybe earn more money that way???",
+			"styleAttributes":{},
+			"x":-1340,
+			"y":1440,
+			"width":300,
+			"height":120
+		},
+		{
+			"id":"ce66d788a2437461",
+			"type":"text",
+			"text":"### Maybe in the future\n- Cross message code breaking\n- ",
+			"styleAttributes":{},
+			"x":920,
+			"y":0,
+			"width":380,
+			"height":300
+		},
+		{
+			"id":"e0b332999bdbc124",
+			"type":"text",
+			"text":"### Brainstorming\n- Redacting - preventing collateral damage morally (roomate, one time date, ex, etc who may or may not be involved) but also lowers workload later on\n- Character personal privacy; being surveilled (told in the beginning) maybe personal stuff comes up in documents / database\n\t- maybe a love interest off work? but overtime and secrecy about work make it strained\n\t- Maybe that assigned 'friend' is the one who writes the report on you\n- a mobster wants to leave, but you have a case against him, and you choose morally to let him go; you then see maybe engagement photos later?",
+			"styleAttributes":{},
+			"x":880,
+			"y":540,
+			"width":640,
+			"height":450
+		},
+		{
+			"id":"e0a75383f030e16e",
+			"type":"text",
+			"text":"### Ending 4 - reasonble doubt\nRequirements:\n- Accept bribes.\n- Deliberately suppress evidence.\n- Maintain contact with former criminal associates.\n\nprotect some while allowing others\nmaybe money for rent\ntoo greedy\nWatching protected people disappear from network; they know it's a sham\n\nCharges dropped, you have a lot of money\n\nEverything seems fine, until they message you for more work.\n\nimplication: you now work for the criminals",
+			"styleAttributes":{},
+			"x":2860,
+			"y":230,
+			"width":1040,
+			"height":440
+		},
+		{
+			"id":"7ecefa17cd2b4874",
+			"type":"text",
+			"text":"### Ending 5 - VIP\nRequirements:\n- Allow departmental suspicion to become too high.\n- Repeatedly violate protocol.\n- Get caught suppressing evidence or accessing unauthorized information.\n- Overall fail to do \n\nworkstation access denied\nhandler asks u to wait, and you're given your own case file\nMessages, photographs, relationships, conversations with handler\nthe style is the same as the reports you sent\n\nCooperation agreement is revoked, and your original charges reinstated\n\nimplication: you're on the other side of the system you built",
+			"styleAttributes":{},
+			"x":2860,
+			"y":700,
+			"width":1040,
+			"height":440
+		},
+		{
+			"id":"0205345b77ef3610",
+			"type":"text",
+			"text":"### Ending 6 - Privacy please\nRequirements:\n- Discover evidence of departmental misconduct.\n- Preserve specific pieces of evidence throughout the operation.\n- Choose to disclose them near the end.\n\nThroughout the game, the player occasionally encounters material they aren’t supposed to see.\n- Instructions to disregard an imminent threat.\n- Evidence that civilian information is being retained indefinitely.\n- Internal reports contradicting public statements.\n- Records of surveillance exceeding the operation’s stated scope.\n- A preventable assassination that management knowingly allowed.\n\nuse case-building to build case against employer (mainly to defend yourself)\ncolleg messages, internal directives, statements, photographs, redact civilians\nNo productivity bonus\nSubmitted to independent journalist; publicity and investigations. agreement revoked, handler asks you if you realize how many people you could have helped\n\ndebate, ad a new surveillance program is approved among uproar\nimplication: exposed system, but did it change",
+			"styleAttributes":{},
+			"x":2860,
+			"y":1180,
+			"width":1040,
+			"height":590
+		},
+		{
+			"id":"5775ac1e178ed8da",
+			"type":"text",
+			"text":"1. for contradiction and reprimanding, internal messages deleted so you're incentivised to record\n2. personal case file for operation details, promises, etc\n3. employer prosecutes other informants\n4. challenge civilian case who is innocent\n\nat the end, they find out; you can choose to get immunity by giving up evidence, or release it; no more money, but public scrutiny and maybe justice for affected\n\nredaction here too?",
+			"styleAttributes":{},
+			"x":4000,
+			"y":1420,
+			"width":460,
+			"height":400
+		},
+		{
+			"id":"45b2d7734ca28e6e",
+			"type":"text",
+			"text":"### Ending 1 - good employee\nRequirements:\n- Maintain a high performance rating.\n- Follow departmental instructions.\n- Avoid unauthorized intervention.\n- Complete the operation successfully.\n- The operation ends exactly as management hoped.\n\nHundreds of arrests. Millions in seized assets. International acclaim. Your supervisors congratulate you personally.\nYour charges are dropped as promised.\nYou’re offered a permanent position as an intelligence analyst.\nThe final report shows an extraordinary number of successful investigations, alongside an equally extraordinary amount of retained civilian information and several preventable deaths.\nNobody mentions those.\nYou receive a message from your handler.\n\n\nWe’ll be in touch about the next one.\nThe game returns to a familiar login screen.\nExcept this time, it’s a different operation.\nThe implication: ANOM was never going to be the last.",
+			"styleAttributes":{},
+			"x":1780,
+			"y":230,
+			"width":1040,
+			"height":580
+		},
+		{
+			"id":"4d7609a3fb685517",
+			"type":"text",
+			"text":"### Ending 2 - clean conscience\nRequirements:\n- Intervene in a significant number of imminent threats.\n- Protect civilian information where possible.\n- Maintain sufficient performance to remain employed.\n- Avoid exposing the operation entirely.\n\nStopped multiple deaths; but compromised a lot of potential cases\nManagement not impressed\nBonus withheld, handler tells you they won't contact you again\n\nYou get home, maybe you get one last look at the lives you saved\nThey'll never know you did this\n\nimplication: the difference you made is silent",
+			"styleAttributes":{},
+			"x":1780,
+			"y":850,
+			"width":1040,
+			"height":440
+		},
+		{
+			"id":"0749681794e09e58",
+			"type":"text",
+			"text":"### Ending 3 - ANOM sussed\nRequirements:\n- Repeatedly intervene in situations where ANOM is the only plausible source of information.\n- Allow criminal suspicion to reach a critical threshold.\n\nmore paranoia\nmessages stop coming\nPhotos of your building, wife, pets, etc etc\nHandler tells you not to go home\n\nlast scene: message on computer from handler asking if you're safe\n\nimplication: saved some, but not everyone. and yourself.",
+			"styleAttributes":{},
+			"x":1780,
+			"y":1330,
+			"width":1040,
+			"height":440
 		}
 	],
 	"edges":[
@@ -377,6 +478,42 @@
 			"fromNode":"866fa3e57c6ae780",
 			"fromSide":"right",
 			"toNode":"e4a156d3ce69b4e8",
+			"toSide":"left"
+		},
+		{
+			"id":"0f8350c3388ed484",
+			"styleAttributes":{},
+			"toFloating":false,
+			"fromNode":"0947995af6887761",
+			"fromSide":"left",
+			"toNode":"302b78757e4ca4a6",
+			"toSide":"right"
+		},
+		{
+			"id":"e77e7e750d0f9a62",
+			"styleAttributes":{},
+			"toFloating":false,
+			"fromNode":"3e08b91488233a39",
+			"fromSide":"right",
+			"toNode":"ce66d788a2437461",
+			"toSide":"left"
+		},
+		{
+			"id":"fff625ad3838738a",
+			"styleAttributes":{},
+			"toFloating":false,
+			"fromNode":"3e08b91488233a39",
+			"fromSide":"right",
+			"toNode":"e0b332999bdbc124",
+			"toSide":"left"
+		},
+		{
+			"id":"43819cd9da54551b",
+			"styleAttributes":{},
+			"toFloating":false,
+			"fromNode":"0205345b77ef3610",
+			"fromSide":"right",
+			"toNode":"5775ac1e178ed8da",
 			"toSide":"left"
 		}
 	],
