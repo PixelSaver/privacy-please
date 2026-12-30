@@ -1,6 +1,8 @@
 [gd_scene format=3 uid="uid://6mqfly5oq1rh"]
 
 [ext_resource type="Script" uid="uid://be73ub4toy3jf" path="res://standalones/chat_manager.gd" id="1_tlcpi"]
+[ext_resource type="Resource" uid="uid://b2hsv7aww1skx" path="res://assets/chats/chat_database.tres" id="2_rfgwx"]
 
 [node name="ChatManager" type="Node" unique_id=27346111]
 script = ExtResource("1_tlcpi")
+db = ExtResource("2_rfgwx")

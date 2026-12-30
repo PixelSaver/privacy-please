@@ -1,0 +1,16 @@
+[remap]
+
+importer="dialogue_manager"
+importer_version=18
+type="Resource"
+uid="uid://bbatufjpyijtj"
+path="res://.godot/imported/alex_sarah.dialogue-b805fbe4289aff6878d0e09b1d8ad5d4.tres"
+
+[deps]
+
+source_file="res://assets/chats/alex_sarah.dialogue"
+dest_files=["res://.godot/imported/alex_sarah.dialogue-b805fbe4289aff6878d0e09b1d8ad5d4.tres"]
+
+[params]
+
+defaults=true

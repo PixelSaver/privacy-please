@@ -1,0 +1,13 @@
+[gd_resource type="Resource" script_class="ChatDatabase" format=3 uid="uid://b2hsv7aww1skx"]
+
+[ext_resource type="Script" uid="uid://dbs4435dsf3ry" path="res://addons/dialogue_manager/dialogue_resource.gd" id="1_tm22x"]
+[ext_resource type="Resource" uid="uid://bbatufjpyijtj" path="res://assets/chats/alex_sarah.dialogue" id="2_snjac"]
+[ext_resource type="Script" uid="uid://d3l2ph5jf10bo" path="res://standalones/chat_database.gd" id="3_mmuxf"]
+
+[resource]
+script = ExtResource("3_mmuxf")
+directory = "res://assets/chats"
+conversations = Dictionary[StringName, ExtResource("1_tm22x")]({
+&"alex_sarah": ExtResource("2_snjac")
+})
+metadata/_custom_type_script = "uid://d3l2ph5jf10bo"
