@@ -1,5 +1,6 @@
 [gd_scene format=3 uid="uid://qrcoqa1f41ol"]
 
+[ext_resource type="Script" uid="uid://bem8j03id3ws" path="res://scenes/splash/anom_logo.gd" id="1_ha0cq"]
 [ext_resource type="Texture2D" uid="uid://kckoc2v5lrrh" path="res://assets/ui/anom_logo.svg" id="1_wp326"]
 [ext_resource type="Script" uid="uid://dpjimwrqm2qvx" path="res://utilities/line_tools/corner_round_line.gd" id="2_8tbu6"]
 [ext_resource type="Script" uid="uid://cxapy85akdrhf" path="res://utilities/line_tools/line_animate_component.gd" id="2_d1vej"]
@@ -190,9 +191,18 @@ _data = {
 &"scroll": SubResource("Animation_ha0cq")
 }
 
-[node name="AnomLogo" type="Control" unique_id=896521417]
+[node name="AnomLogo" type="Control" unique_id=1194556278 node_paths=PackedStringArray("a", "n", "o", "slash", "slash_occlusion", "shadow", "m")]
 layout_mode = 3
 anchors_preset = 0
+script = ExtResource("1_ha0cq")
+a = NodePath("A/AnimA")
+n = NodePath("N/AnimN")
+o = NodePath("O/AnimO")
+slash = NodePath("\\/Anim\\")
+slash_occlusion = NodePath("\\/\\2/Anim\\2")
+shadow = NodePath("\\/Control/Panel/ShadowTweenable")
+m = NodePath("M/AnimM")
+metadata/_custom_type_script = "uid://e0s6oeo4pcwr"
 
 [node name="AnomLogo" type="Sprite2D" parent="." unique_id=725381290]
 visible = false
