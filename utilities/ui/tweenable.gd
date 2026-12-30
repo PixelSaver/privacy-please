@@ -24,6 +24,8 @@ enum Mode {
 @export_tool_button("Randomize distance") var randomize_action = _randomize_distance
 @export var randomized_range := Vector2(0, 100)
 var parent: Control
+var original_local_position := Vector2.ZERO
+var original_global_position := Vector2.ZERO
 
 
 func _validate_property(property: Dictionary) -> void:
@@ -35,12 +37,13 @@ func _validate_property(property: Dictionary) -> void:
 
 func _regrab_editor_parent() -> void:
 	parent = get_parent() as Control
-	if not parent:
+	if not is_instance_valid(parent):
 		push_warning("Tweenable <%s> could not find it's parent, queue_free()ing" % self)
 		queue_free()
 	if _is_offset_transform():
 		parent.offset_transform_enabled = true
 		parent.offset_transform_pivot_ratio = ot_pivot_ratio
+	original_local_position = parent.position
 
 
 func _randomize_distance():
@@ -61,18 +64,17 @@ func _ready() -> void:
 func apply(t: float) -> void:
 	if not parent or not is_instance_valid(parent):
 		return
-	var origin = direction.normalized() * from_to.x
-	var offset = direction.normalized() * (from_to.y - from_to.x) * t
-	var final = origin + offset
-	if use_local_transform:
-		final *= parent.get_transform()
+	var distance := lerpf(from_to.x, from_to.y, t)
+	var offset = direction.normalized() * distance
 
 	match tween_mode:
 		Mode.GLOBAL_POSITION:
-			parent.global_position = final
+			parent.global_position = original_global_position + offset
 		Mode.LOCAL_POSITION:
-			parent.position = final
+			if use_local_transform:
+				offset = offset.rotated(parent.rotation)
+			parent.position = original_local_position + offset
 		Mode.OFFSET_TRANSFORM_POSITION:
-			parent.offset_transform_position = final
+			parent.offset_transform_position = offset
 		Mode.OFFSET_TRANSFORM_POSITION_RATIO:
-			parent.offset_transform_position_ratio = final
+			parent.offset_transform_position_ratio = offset

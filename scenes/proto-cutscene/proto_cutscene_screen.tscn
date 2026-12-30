@@ -1,0 +1,32 @@
+[gd_scene format=3 uid="uid://dwk51701mvxns"]
+
+[ext_resource type="Script" uid="uid://cuwlnopoxxltm" path="res://scenes/proto-cutscene/proto_cutscene_screen.gd" id="1_dqw4l"]
+
+[node name="CutsceneScreen" type="Control" unique_id=1202024388 node_paths=PackedStringArray("text_label")]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 1
+script = ExtResource("1_dqw4l")
+text_label = NodePath("AspectRatioContainer/RichTextLabel")
+metadata/_custom_type_script = "uid://e0s6oeo4pcwr"
+
+[node name="AspectRatioContainer" type="AspectRatioContainer" parent="." unique_id=24147630]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+stretch_mode = 1
+
+[node name="RichTextLabel" type="RichTextLabel" parent="AspectRatioContainer" unique_id=1093308954]
+layout_mode = 2
+mouse_filter = 1
+bbcode_enabled = true
+scroll_active = false
+horizontal_alignment = 1
+vertical_alignment = 1

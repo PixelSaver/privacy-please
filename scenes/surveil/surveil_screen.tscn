@@ -1,0 +1,13 @@
+[gd_scene format=3 uid="uid://d1m0o6lipd7qp"]
+
+[ext_resource type="Script" uid="uid://bufnhlyvf2qgh" path="res://scenes/surveil/surveil_screen.gd" id="1_yrh7l"]
+
+[node name="SurveilScreen" type="Control" unique_id=2069994627]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_yrh7l")
+metadata/_custom_type_script = "uid://e0s6oeo4pcwr"

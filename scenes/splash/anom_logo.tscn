@@ -1,0 +1,314 @@
+[gd_scene format=3 uid="uid://qrcoqa1f41ol"]
+
+[ext_resource type="Texture2D" uid="uid://kckoc2v5lrrh" path="res://assets/ui/anom_logo.svg" id="1_wp326"]
+[ext_resource type="Script" uid="uid://dpjimwrqm2qvx" path="res://utilities/line_tools/corner_round_line.gd" id="2_8tbu6"]
+[ext_resource type="Script" uid="uid://cxapy85akdrhf" path="res://utilities/line_tools/line_animate_component.gd" id="2_d1vej"]
+[ext_resource type="Script" uid="uid://b4pdlxyjxim6i" path="res://utilities/ui/tweenable.gd" id="4_nv31q"]
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_d1vej"]
+bg_color = Color(0, 0, 0, 0.30980393)
+corner_detail = 2
+
+[sub_resource type="Animation" id="Animation_nv31q"]
+length = 0.001
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("M/AnimM:animation_progress")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [1.0]
+}
+tracks/1/type = "value"
+tracks/1/imported = false
+tracks/1/enabled = true
+tracks/1/path = NodePath("\\/Anim\\:animation_progress")
+tracks/1/interp = 1
+tracks/1/loop_wrap = true
+tracks/1/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [1.0]
+}
+tracks/2/type = "value"
+tracks/2/imported = false
+tracks/2/enabled = true
+tracks/2/path = NodePath("\\/\\2/Anim\\2:animation_progress")
+tracks/2/interp = 1
+tracks/2/loop_wrap = true
+tracks/2/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [1.0]
+}
+tracks/3/type = "value"
+tracks/3/imported = false
+tracks/3/enabled = true
+tracks/3/path = NodePath("O/AnimO:animation_progress")
+tracks/3/interp = 1
+tracks/3/loop_wrap = true
+tracks/3/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [1.0]
+}
+tracks/4/type = "value"
+tracks/4/imported = false
+tracks/4/enabled = true
+tracks/4/path = NodePath("N/AnimN:animation_progress")
+tracks/4/interp = 1
+tracks/4/loop_wrap = true
+tracks/4/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [1.0]
+}
+tracks/5/type = "value"
+tracks/5/imported = false
+tracks/5/enabled = true
+tracks/5/path = NodePath("A/AnimA:animation_progress")
+tracks/5/interp = 1
+tracks/5/loop_wrap = true
+tracks/5/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [1.0]
+}
+tracks/6/type = "value"
+tracks/6/imported = false
+tracks/6/enabled = true
+tracks/6/path = NodePath("\\/Control/Panel/ShadowTweenable:tween_value")
+tracks/6/interp = 1
+tracks/6/loop_wrap = true
+tracks/6/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [1.0]
+}
+
+[sub_resource type="Animation" id="Animation_ha0cq"]
+resource_name = "scroll"
+length = 5.0
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("M/AnimM:animation_progress")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(4, 5),
+"transitions": PackedFloat32Array(1, 1),
+"update": 0,
+"values": [0.0, 1.0]
+}
+tracks/1/type = "value"
+tracks/1/imported = false
+tracks/1/enabled = true
+tracks/1/path = NodePath("\\/Anim\\:animation_progress")
+tracks/1/interp = 1
+tracks/1/loop_wrap = true
+tracks/1/keys = {
+"times": PackedFloat32Array(3, 4),
+"transitions": PackedFloat32Array(1, 1),
+"update": 0,
+"values": [0.0, 1.0]
+}
+tracks/2/type = "value"
+tracks/2/imported = false
+tracks/2/enabled = true
+tracks/2/path = NodePath("\\/\\2/Anim\\2:animation_progress")
+tracks/2/interp = 1
+tracks/2/loop_wrap = true
+tracks/2/keys = {
+"times": PackedFloat32Array(3, 4),
+"transitions": PackedFloat32Array(1, 1),
+"update": 0,
+"values": [0.0, 1.0]
+}
+tracks/3/type = "value"
+tracks/3/imported = false
+tracks/3/enabled = true
+tracks/3/path = NodePath("O/AnimO:animation_progress")
+tracks/3/interp = 1
+tracks/3/loop_wrap = true
+tracks/3/keys = {
+"times": PackedFloat32Array(2, 3),
+"transitions": PackedFloat32Array(1, 1),
+"update": 0,
+"values": [0.0, 1.0]
+}
+tracks/4/type = "value"
+tracks/4/imported = false
+tracks/4/enabled = true
+tracks/4/path = NodePath("N/AnimN:animation_progress")
+tracks/4/interp = 1
+tracks/4/loop_wrap = true
+tracks/4/keys = {
+"times": PackedFloat32Array(1, 2),
+"transitions": PackedFloat32Array(1, 1),
+"update": 0,
+"values": [0.0, 1.0]
+}
+tracks/5/type = "value"
+tracks/5/imported = false
+tracks/5/enabled = true
+tracks/5/path = NodePath("A/AnimA:animation_progress")
+tracks/5/interp = 1
+tracks/5/loop_wrap = true
+tracks/5/keys = {
+"times": PackedFloat32Array(0, 1),
+"transitions": PackedFloat32Array(1, 1),
+"update": 0,
+"values": [0.0, 1.0]
+}
+tracks/6/type = "value"
+tracks/6/imported = false
+tracks/6/enabled = true
+tracks/6/path = NodePath("\\/Control/Panel/ShadowTweenable:tween_value")
+tracks/6/interp = 1
+tracks/6/loop_wrap = true
+tracks/6/keys = {
+"times": PackedFloat32Array(3, 4),
+"transitions": PackedFloat32Array(1, 1),
+"update": 0,
+"values": [0.0, 1.0]
+}
+
+[sub_resource type="AnimationLibrary" id="AnimationLibrary_ltput"]
+_data = {
+&"RESET": SubResource("Animation_nv31q"),
+&"scroll": SubResource("Animation_ha0cq")
+}
+
+[node name="AnomLogo" type="Control" unique_id=896521417]
+layout_mode = 3
+anchors_preset = 0
+
+[node name="AnomLogo" type="Sprite2D" parent="." unique_id=725381290]
+visible = false
+texture = ExtResource("1_wp326")
+
+[node name="A" type="Line2D" parent="." unique_id=1603779111]
+points = PackedVector2Array(-189, 39, -162, -42, -134, 39)
+joint_mode = 2
+begin_cap_mode = 2
+end_cap_mode = 2
+round_precision = 16
+
+[node name="AnimA" type="Node" parent="A" unique_id=544994093]
+script = ExtResource("2_d1vej")
+animation_progress = 1.0
+metadata/_custom_type_script = "uid://cxapy85akdrhf"
+
+[node name="N" type="Line2D" parent="." unique_id=2124287827]
+points = PackedVector2Array(-76, 39, -76, -42, -32, 38, -32, -42)
+joint_mode = 2
+begin_cap_mode = 2
+end_cap_mode = 2
+round_precision = 16
+
+[node name="AnimN" type="Node" parent="N" unique_id=1796723740]
+script = ExtResource("2_d1vej")
+animation_progress = 1.0
+metadata/_custom_type_script = "uid://cxapy85akdrhf"
+
+[node name="O" type="Line2D" parent="." unique_id=1523218836]
+points = PackedVector2Array(57.63, -41.5, 59.63619, -41.368507, 61.60805, -40.97628, 63.511845, -40.330025, 65.315, -39.44081, 66.986664, -38.323837, 68.49823, -36.99823, 69.82384, -35.486664, 70.94081, -33.815, 71.83003, -32.011845, 72.47628, -30.108047, 72.86851, -28.136187, 73, -26.13, 73, 23.229998, 72.86851, 25.236185, 72.47628, 27.208046, 71.83003, 29.111843, 70.94081, 30.914997, 69.82384, 32.586662, 68.49823, 34.09823, 66.986664, 35.423836, 65.315, 36.54081, 63.511845, 37.430023, 61.60805, 38.07628, 59.63619, 38.468506, 57.63, 38.6, 44.37, 38.6, 42.36381, 38.468506, 40.39195, 38.07628, 38.488155, 37.430027, 36.684998, 36.54081, 35.013336, 35.423836, 33.50177, 34.09823, 32.17616, 32.586662, 31.059189, 30.914999, 30.169971, 29.111843, 29.52372, 27.208048, 29.13149, 25.236183, 29, 23.229996, 29, -26.130001, 29.131493, -28.136189, 29.52372, -30.108047, 30.169971, -32.011845, 31.059189, -33.815, 32.17616, -35.48666, 33.501766, -36.99823, 35.013336, -38.323837, 36.685, -39.44081, 38.48815, -40.330025, 40.391953, -40.97628, 42.363808, -41.368507, 44.37, -41.5)
+closed = true
+joint_mode = 2
+begin_cap_mode = 2
+end_cap_mode = 2
+round_precision = 16
+script = ExtResource("2_8tbu6")
+corners = Vector4(29, -41.5, 73, 38.6)
+corner_radius = 15.37
+corner_detail = 12
+
+[node name="AnimO" type="Node" parent="O" unique_id=1791521539]
+script = ExtResource("2_d1vej")
+animation_progress = 1.0
+metadata/_custom_type_script = "uid://cxapy85akdrhf"
+
+[node name="\\" type="Line2D" parent="." unique_id=242506223]
+points = PackedVector2Array(78, -41, 23, 38)
+joint_mode = 2
+begin_cap_mode = 2
+end_cap_mode = 2
+round_precision = 16
+
+[node name="\\2" type="Line2D" parent="\\" unique_id=1595444509]
+show_behind_parent = true
+position = Vector2(2, 2)
+points = PackedVector2Array(78, -41, 23, 38)
+default_color = Color(0, 0, 0, 0.4627451)
+joint_mode = 2
+begin_cap_mode = 2
+end_cap_mode = 2
+round_precision = 16
+
+[node name="Anim\\2" type="Node" parent="\\/\\2" unique_id=1458042931]
+script = ExtResource("2_d1vej")
+animation_progress = 1.0
+metadata/_custom_type_script = "uid://cxapy85akdrhf"
+
+[node name="Anim\\" type="Node" parent="\\" unique_id=565525979]
+script = ExtResource("2_d1vej")
+animation_progress = 1.0
+metadata/_custom_type_script = "uid://cxapy85akdrhf"
+
+[node name="Control" type="Control" parent="\\" unique_id=1586060964]
+show_behind_parent = true
+clip_contents = true
+layout_mode = 3
+anchors_preset = 0
+offset_left = 15.000002
+offset_top = -49.000004
+offset_right = 86.0
+offset_bottom = 45.999996
+offset_transform_enabled = true
+
+[node name="Panel" type="Panel" parent="\\/Control" unique_id=1383897081]
+show_behind_parent = true
+layout_mode = 0
+offset_left = 5.0
+offset_top = 91.000015
+offset_right = 55.0
+offset_bottom = 201.00002
+rotation = -2.5307274
+offset_transform_enabled = true
+offset_transform_position = Vector2(-50, 0)
+theme_override_styles/panel = SubResource("StyleBoxFlat_d1vej")
+
+[node name="ShadowTweenable" type="Node" parent="\\/Control/Panel" unique_id=540494022]
+script = ExtResource("4_nv31q")
+tween_value = 1.0
+tween_mode = 3
+direction = Vector2(0, 1)
+from_to = Vector2(1, 0)
+metadata/_custom_type_script = "uid://b4pdlxyjxim6i"
+
+[node name="M" type="Line2D" parent="." unique_id=1709526996]
+points = PackedVector2Array(133, 39, 133, -42, 160, 2, 187, -42, 187, 39)
+joint_mode = 2
+begin_cap_mode = 2
+end_cap_mode = 2
+round_precision = 16
+
+[node name="AnimM" type="Node" parent="M" unique_id=952952150]
+script = ExtResource("2_d1vej")
+animation_progress = 1.0
+metadata/_custom_type_script = "uid://cxapy85akdrhf"
+
+[node name="AnomScroll" type="AnimationPlayer" parent="." unique_id=2112756491]
+libraries/ = SubResource("AnimationLibrary_ltput")
+speed_scale = 3.0

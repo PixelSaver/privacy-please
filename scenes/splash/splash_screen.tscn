@@ -1,0 +1,28 @@
+[gd_scene format=3 uid="uid://4ga8t2v6q00c"]
+
+[ext_resource type="Script" uid="uid://f4r781xj5vba" path="res://scenes/splash/splash_screen.gd" id="1_jg6k4"]
+[ext_resource type="Texture2D" uid="uid://kckoc2v5lrrh" path="res://assets/ui/anom_logo.svg" id="2_pxl2w"]
+
+[node name="SplashScreen" type="Control" unique_id=1525267918]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_jg6k4")
+metadata/_custom_type_script = "uid://e0s6oeo4pcwr"
+
+[node name="CenterContainer" type="CenterContainer" parent="." unique_id=2115836622]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="Control" type="Control" parent="CenterContainer" unique_id=448167313]
+layout_mode = 2
+
+[node name="AnomLogo" type="Sprite2D" parent="CenterContainer/Control" unique_id=1791660924]
+texture = ExtResource("2_pxl2w")
