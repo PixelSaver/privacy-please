@@ -11,3 +11,80 @@ grow_horizontal = 2
 grow_vertical = 2
 script = ExtResource("1_yrh7l")
 metadata/_custom_type_script = "uid://e0s6oeo4pcwr"
+
+[node name="HBoxContainer" type="HBoxContainer" parent="." unique_id=602998779]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="Sidebar" type="VBoxContainer" parent="HBoxContainer" unique_id=928146253]
+layout_mode = 2
+size_flags_horizontal = 3
+size_flags_stretch_ratio = 0.4
+
+[node name="SidebarLabel" type="RichTextLabel" parent="HBoxContainer/Sidebar" unique_id=381471184]
+layout_mode = 2
+text = "Sidebar"
+fit_content = true
+scroll_active = false
+autowrap_mode = 0
+
+[node name="ScrollContainer" type="ScrollContainer" parent="HBoxContainer/Sidebar" unique_id=1322512602]
+layout_mode = 2
+size_flags_vertical = 3
+scroll_hint_mode = 1
+
+[node name="VBoxContainer" type="VBoxContainer" parent="HBoxContainer/Sidebar/ScrollContainer" unique_id=1182704493]
+layout_mode = 2
+size_flags_horizontal = 3
+
+[node name="Button" type="Button" parent="HBoxContainer/Sidebar/ScrollContainer/VBoxContainer" unique_id=980476003]
+layout_mode = 2
+text = "chat"
+
+[node name="Button2" type="Button" parent="HBoxContainer/Sidebar/ScrollContainer/VBoxContainer" unique_id=435003324]
+layout_mode = 2
+text = "chat"
+
+[node name="Button3" type="Button" parent="HBoxContainer/Sidebar/ScrollContainer/VBoxContainer" unique_id=778239550]
+layout_mode = 2
+text = "chat"
+
+[node name="Button4" type="Button" parent="HBoxContainer/Sidebar/ScrollContainer/VBoxContainer" unique_id=1634860940]
+layout_mode = 2
+text = "chat"
+
+[node name="Button5" type="Button" parent="HBoxContainer/Sidebar/ScrollContainer/VBoxContainer" unique_id=1580364517]
+layout_mode = 2
+text = "chat"
+
+[node name="Button6" type="Button" parent="HBoxContainer/Sidebar/ScrollContainer/VBoxContainer" unique_id=1522433660]
+layout_mode = 2
+text = "chat"
+
+[node name="Button7" type="Button" parent="HBoxContainer/Sidebar/ScrollContainer/VBoxContainer" unique_id=1324157949]
+layout_mode = 2
+text = "chat"
+
+[node name="Button8" type="Button" parent="HBoxContainer/Sidebar/ScrollContainer/VBoxContainer" unique_id=1937576612]
+layout_mode = 2
+text = "chat"
+
+[node name="Button9" type="Button" parent="HBoxContainer/Sidebar/ScrollContainer/VBoxContainer" unique_id=1046820663]
+layout_mode = 2
+text = "chat"
+
+[node name="Button10" type="Button" parent="HBoxContainer/Sidebar/ScrollContainer/VBoxContainer" unique_id=1669850449]
+layout_mode = 2
+text = "chat"
+
+[node name="Button11" type="Button" parent="HBoxContainer/Sidebar/ScrollContainer/VBoxContainer" unique_id=2120831802]
+layout_mode = 2
+text = "chat"
+
+[node name="Chat" type="Control" parent="HBoxContainer" unique_id=1208643672]
+layout_mode = 2
+size_flags_horizontal = 3
