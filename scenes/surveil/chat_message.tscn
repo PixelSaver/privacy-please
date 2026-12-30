@@ -1,0 +1,19 @@
+[gd_scene format=3 uid="uid://bqb51qbxqx7k3"]
+
+[ext_resource type="Script" uid="uid://deenx2odr08ro" path="res://scenes/surveil/chat_message.gd" id="1_2r7ul"]
+
+[node name="ChatMessage" type="MarginContainer" unique_id=2101177374 node_paths=PackedStringArray("label")]
+propagate_maximum_size = false
+offset_right = 41.0
+offset_bottom = 95.0
+mouse_filter = 0
+theme_override_constants/margin_left = 0
+theme_override_constants/margin_top = 0
+theme_override_constants/margin_right = 0
+theme_override_constants/margin_bottom = 0
+script = ExtResource("1_2r7ul")
+label = NodePath("Label")
+metadata/_custom_type_script = "uid://deenx2odr08ro"
+
+[node name="Label" type="Label" parent="." unique_id=1122395987]
+layout_mode = 2

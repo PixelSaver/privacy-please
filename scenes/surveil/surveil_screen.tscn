@@ -1,6 +1,8 @@
 [gd_scene format=3 uid="uid://d1m0o6lipd7qp"]
 
 [ext_resource type="Script" uid="uid://bufnhlyvf2qgh" path="res://scenes/surveil/surveil_screen.gd" id="1_yrh7l"]
+[ext_resource type="Script" uid="uid://bmuhwrkpx41ug" path="res://scenes/surveil/chat_display.gd" id="2_ige6d"]
+[ext_resource type="PackedScene" uid="uid://bqb51qbxqx7k3" path="res://scenes/surveil/chat_message.tscn" id="3_hnv01"]
 
 [node name="SurveilScreen" type="Control" unique_id=2069994627]
 layout_mode = 3
@@ -85,6 +87,41 @@ text = "chat"
 layout_mode = 2
 text = "chat"
 
-[node name="Chat" type="Control" parent="HBoxContainer" unique_id=1208643672]
+[node name="Chat" type="Control" parent="HBoxContainer" unique_id=1208643672 node_paths=PackedStringArray("message_parent")]
 layout_mode = 2
 size_flags_horizontal = 3
+script = ExtResource("2_ige6d")
+message_parent = NodePath("VBoxContainer/ScrollContainer/VBoxContainer")
+message_bubble = ExtResource("3_hnv01")
+
+[node name="VBoxContainer" type="VBoxContainer" parent="HBoxContainer/Chat" unique_id=116929034]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="TopBar" type="HBoxContainer" parent="HBoxContainer/Chat/VBoxContainer" unique_id=2029432556]
+layout_mode = 2
+
+[node name="RichTextLabel" type="RichTextLabel" parent="HBoxContainer/Chat/VBoxContainer/TopBar" unique_id=1682223152]
+layout_mode = 2
+bbcode_enabled = true
+text = "chat of mark and boolie"
+fit_content = true
+scroll_active = false
+autowrap_mode = 0
+
+[node name="ScrollContainer" type="ScrollContainer" parent="HBoxContainer/Chat/VBoxContainer" unique_id=365732995]
+layout_mode = 2
+size_flags_vertical = 3
+
+[node name="VBoxContainer" type="VBoxContainer" parent="HBoxContainer/Chat/VBoxContainer/ScrollContainer" unique_id=329599052]
+layout_mode = 2
+size_flags_horizontal = 3
+size_flags_vertical = 3
+alignment = 2
+
+[node name="ChatMessage" parent="HBoxContainer/Chat/VBoxContainer/ScrollContainer/VBoxContainer" unique_id=1844573737 instance=ExtResource("3_hnv01")]
+layout_mode = 2

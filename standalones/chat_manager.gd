@@ -67,6 +67,10 @@ func get_dialogue(id: StringName) -> DialogueResource:
 	return db.conversations.get(id)
 
 
+func get_history(id: StringName) -> Array[DialogueLine]:
+	return history.get(id, []).duplicate() as Array[DialogueLine]
+
+
 func _process(delta: float) -> void:
 	if not running or advancing or Global.is_paused:
 		return
@@ -169,7 +173,6 @@ func deliver_messages(minute: int) -> void:
 		return
 	for entry in schedule[minute]:
 		history[entry.id].append(entry.line)
-		Log.pr("Working as intended")
 		message_received.emit(entry.id, entry.line)
 	schedule.erase(minute)
 
