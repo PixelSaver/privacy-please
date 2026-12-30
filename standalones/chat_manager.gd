@@ -19,7 +19,7 @@ var last_minute := -1
 ## whether or not the chat manager is running game clock and days
 var running := false
 ## whether or not chat manager is loading a new day
-var advancing
+var advancing := false
 
 
 func _ready() -> void:
@@ -95,7 +95,7 @@ func get_time_vector() -> Vector3i:
 
 func _load_day(day: int) -> void:
 	schedule.clear()
-	var cue := "day_%d" % day
+	var cue := "day_%d" % (day + 1)
 	for id in get_conversation_ids():
 		var dialogue = get_dialogue(id)
 		if dialogue == null:
@@ -128,6 +128,7 @@ func _schedule_message(id: StringName, line: DialogueLine, day: int) -> void:
 	var minute := parse_time(time)
 	if minute < 0:
 		Log.err('Invalid timestamp "%s" in <%s>' % [time, id])
+		return
 
 	var timestamp := day * MINUTES_PER_DAY + minute
 
@@ -146,7 +147,7 @@ func parse_time(time_str: String) -> int:
 	var hour := parts[0].to_int()
 	var minute := parts[1].to_int()
 
-	if hour > 0 or hour >= 24 or minute < 0 or minute >= 60:
+	if hour < 0 or hour >= 24 or minute < 0 or minute >= 60:
 		return -1
 	return hour * 60 + minute
 
@@ -168,6 +169,7 @@ func deliver_messages(minute: int) -> void:
 		return
 	for entry in schedule[minute]:
 		history[entry.id].append(entry.line)
+		Log.pr("Working as intended")
 		message_received.emit(entry.id, entry.line)
 	schedule.erase(minute)
 
